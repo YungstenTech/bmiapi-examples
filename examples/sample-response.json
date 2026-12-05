@@ -1,0 +1,183 @@
+{
+  "resultFamily": "works",
+  "data": {
+    "metadata": {
+      "resultFamily": "works",
+      "searchType": "Title",
+      "primaryFilter": "Title",
+      "primaryValue": "EXAMPLE SONG",
+      "secondaryFilter": null,
+      "secondaryValue": null,
+      "searchDatabase": "Songview",
+      "pageNumber": 1,
+      "viewCount": 20,
+      "dedupeApplied": true,
+      "rawSearchContext": null,
+      "encodedSearchContext": null
+    },
+    "results": [
+      {
+        "workTitle": "EXAMPLE SONG",
+        "bmiWorkId": "0000001",
+        "songViewStatus": "Reconciled",
+        "iswc": "T0000000001",
+        "ascapWorkId": "000000001",
+        "alternateTitles": [
+          "EXAMPLE SONG ALTERNATE TITLE"
+        ],
+        "derived": {
+          "listedTotalPercent": 100,
+          "unlistedPercent": 0,
+          "societies": [],
+          "shareTotals": null
+        },
+        "awards": [],
+        "proShares": [
+          {
+            "organization": "BMI",
+            "percentControlled": "50%",
+            "workId": "0000001",
+            "note": null
+          },
+          {
+            "organization": "ASCAP",
+            "percentControlled": "50%",
+            "workId": "000000001",
+            "note": null
+          }
+        ],
+        "writers": {
+          "percentBreakdown": [
+            {
+              "organization": "BMI",
+              "percent": "25%",
+              "note": null
+            },
+            {
+              "organization": "ASCAP",
+              "percent": "25%",
+              "note": null
+            }
+          ],
+          "contributors": [
+            {
+              "name": "WRITER ONE",
+              "affiliation": "BMI",
+              "ipiNumber": "1",
+              "ipiNameNumber": "00000000001",
+              "catalog": null,
+              "isAffiliatedWithBmi": true
+            },
+            {
+              "name": "WRITER TWO",
+              "affiliation": "ASCAP",
+              "ipiNumber": "2",
+              "ipiNameNumber": "00000000002",
+              "catalog": null,
+              "isAffiliatedWithBmi": false
+            }
+          ]
+        },
+        "performers": {
+          "percentBreakdown": [],
+          "values": {
+            "raw": [
+              "PERFORMER ONE",
+              "PERFORMER ONE"
+            ],
+            "deduped": [
+              "PERFORMER ONE"
+            ]
+          }
+        },
+        "publishers": {
+          "percentBreakdown": [
+            {
+              "organization": "BMI",
+              "percent": "25%",
+              "note": null
+            },
+            {
+              "organization": "ASCAP",
+              "percent": "25%",
+              "note": null
+            }
+          ],
+          "entries": [
+            {
+              "name": "PUBLISHER ONE",
+              "affiliation": "BMI",
+              "ipiNumber": "3",
+              "ipiNameNumber": "00000000003",
+              "isAffiliatedWithBmi": true,
+              "catalog": null,
+              "contactInfo": {
+                "hasContactData": true,
+                "phoneNumbers": [
+                  {
+                    "dial": "+15555550100",
+                    "display": "555-555-0100"
+                  }
+                ],
+                "faxNumbers": [],
+                "emails": [
+                  {
+                    "address": "publisher-one@example.com",
+                    "mailtoHref": "mailto:publisher-one@example.com"
+                  }
+                ],
+                "websites": [
+                  {
+                    "url": "https://example.com/",
+                    "label": null
+                  }
+                ],
+                "addresses": [
+                  {
+                    "lines": [
+                      "1 EXAMPLE STREET",
+                      "EXAMPLE CITY"
+                    ]
+                  }
+                ]
+              },
+              "notes": []
+            },
+            {
+              "name": "PUBLISHER TWO",
+              "affiliation": "ASCAP",
+              "ipiNumber": "4",
+              "ipiNameNumber": "00000000004",
+              "isAffiliatedWithBmi": false,
+              "catalog": null,
+              "contactInfo": null,
+              "notes": []
+            }
+          ],
+          "hasOtherNonAscapOrBmiPublishers": false,
+          "otherPublishersNotice": null
+        }
+      }
+    ]
+  },
+  "pagination": {
+    "pageNumber": 1,
+    "viewCount": 20,
+    "totalPages": 1,
+    "totalResults": 1,
+    "totalResultsIsLowerBound": false,
+    "hasNextPage": false,
+    "hasPreviousPage": false,
+    "resultsOnPage": 1,
+    "summary": "1 of 1 work BMI matched."
+  },
+  "warnings": [],
+  "querySuggestions": [],
+  "meta": {
+    "apiVersion": "v1",
+    "requestId": "req_example",
+    "jobId": "job_example",
+    "cached": true,
+    "durationMs": 120
+  }
+}

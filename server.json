@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bmiapi/bmiapi",
+  "description": "BMI Songview API, for Builders and Agents: who wrote it, who controls it, who to call.",
+  "version": "0.1.0",
+  "websiteUrl": "https://bmiapi.com/?ref=mcp-registry",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bmiapi.com/mcp"
+    }
+  ]
+}
