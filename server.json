@@ -1,9 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.bmiapi/bmiapi",
-  "description": "BMI Songview API, for Builders and Agents: who wrote it, who controls it, who to call.",
+  "title": "bmiapi",
+  "description": "Look up a song's writers, publishers and publisher contacts in BMI Songview. Not run by BMI.",
   "version": "0.1.0",
-  "websiteUrl": "https://bmiapi.com/?ref=mcp-registry",
+  "websiteUrl": "https://bmiapi.com/docs/mcp?ref=mcp-registry",
+  "icons": [
+    {
+      "src": "https://bmiapi.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

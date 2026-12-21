@@ -2,6 +2,8 @@
 
 The bmiapi MCP server is at `https://bmiapi.com/mcp`. It is stateless Streamable HTTP with JSON responses. You can connect by URL and sign in, or send an API key as the `Authorization` header.
 
+Setup for VS Code, Codex and other MCP clients is at https://bmiapi.com/docs/mcp?ref=examples-repo.
+
 Sign-in with OAuth works for Claude, Grok and apps on your own computer, such as Claude Code. A hosted agent or a web app sends an API key instead.
 
 ## Claude.ai and Claude Desktop

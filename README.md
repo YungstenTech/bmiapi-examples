@@ -5,6 +5,8 @@
 This repo has small examples that call it.
 
 - Docs: https://bmiapi.com/docs?ref=examples-repo
+- MCP setup for Claude, Grok, Claude Code and other clients: https://bmiapi.com/docs/mcp?ref=examples-repo
+- OpenAPI spec: https://bmiapi.com/openapi.json
 - Pricing: https://bmiapi.com/pricing?ref=examples-repo
 
 ## Get a key
@@ -27,7 +29,7 @@ export BMIAPI_KEY="bmi_YOUR_KEY"
 | [`examples/sample-response.json`](examples/sample-response.json) | The response shape, with placeholder values |
 | [`mcp/claude.md`](mcp/claude.md) | Connect from Claude, Claude Desktop and Claude Code |
 | [`mcp/grok.md`](mcp/grok.md) | Connect from Grok and the xAI API |
-| [`server.json`](server.json) | Draft entry for the MCP registry |
+| [`server.json`](server.json) | Entry for the MCP registry (`com.bmiapi/bmiapi`) |
 
 ## Run a search
 
@@ -46,7 +48,7 @@ A search returns one of two answers:
 
 The scripts handle both and print the answer as JSON.
 
-There are six search endpoints: `title-search`, `writer-search`, `publisher-search`, `performer-search`, `work-id-search` and `iswc-search`, all under `https://bmiapi.com/api/v1/`. The docs list the request body for each. The OpenAPI spec is at https://bmiapi.com/api/openapi.
+There are six search endpoints: `title-search`, `writer-search`, `publisher-search`, `performer-search`, `work-id-search` and `iswc-search`, all under `https://bmiapi.com/api/v1/`. The docs list the request body for each. The OpenAPI spec is at https://bmiapi.com/openapi.json.
 
 ## Plans
 
@@ -57,7 +59,7 @@ There are six search endpoints: `title-search`, `writer-search`, `publisher-sear
 
 ## About bmiapi
 
-bmiapi is an independent tool. It is not affiliated with, endorsed by or operated by BMI.
+bmiapi is run by Yung Recs. It is not affiliated with, endorsed by or operated by BMI.
 
 ## License
 
